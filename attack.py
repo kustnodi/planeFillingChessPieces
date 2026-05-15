@@ -51,6 +51,19 @@ KNIGHT_THREATENS = make_coordinate_generator(
     ]
 )
 
+KING_THREATENS = make_coordinate_generator(
+    [
+        TwoDValue(-1, -1),
+        TwoDValue(-1, 1),
+        TwoDValue(1, -1),
+        TwoDValue(1, 1),
+        TwoDValue(-1, 0),
+        TwoDValue(1, 0),
+        TwoDValue(0, -1),
+        TwoDValue(0, 1),
+    ]
+)
+
 # THREATEN_FNS: dict[str, CoordinateGenerator] = {
 #     "knight":
 #     ),
